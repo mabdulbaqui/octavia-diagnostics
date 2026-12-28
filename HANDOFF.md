@@ -9,15 +9,16 @@ The owner says these notes are a small early draft: incomplete, and some of it i
 - **Guesses, do not rely on them:** engine type, automatic gearbox, the cause of every fault.
 
 ## Where things stand (2026-12-28)
-- The first Launch Health Report is saved in `reports/` and analysed. Nothing has been cleared or changed on the car.
-- Main lead: P0116 (coolant temperature signal implausible). It fits the hard starting but is **not proven**. No parts should be bought yet.
-- Safety item: P1429 (brake vacuum pump circuit). Result of the brake pedal check: not reported yet.
+- **Latest scan, 14:54:** only 00470 (gateway) remains. The other codes from 13:04 are gone, probably cleared; the owner has not confirmed this. Not proof of a repair.
+- Live data at idle (14:09): coolant 99 °C, believable when hot. A cold reading is still needed.
+- Main lead (code seen at 13:04, absent at 14:54): P0116 (coolant temperature signal implausible). It fits the hard starting but is **not proven**. No parts should be bought yet.
+- Safety item (code seen at 13:04, absent at 14:54): P1429 (brake vacuum pump circuit). Result of the brake pedal check: not reported yet.
 
 - Laptop session findings, including how to transfer files by Bluetooth and notes on 00470: `research/2026-12-28_laptop-session.md`.
 
 ## Waiting for the owner
 1. Brake pedal check result (steps in `diagnostics-log.md`).
-2. Freeze frame for P0116 and P1429, before any code is cleared.
+2. Were the codes cleared on 2026-12-28? If P0116 or P1429 returns, save its freeze frame before anything is cleared.
 3. Version Information for modules 01 and 02 (engine code, ECU part number, gearbox).
 4. Cold-start recording of module 01: coolant temp, intake air temp, RPM, battery voltage, plus outside temperature.
 5. Answers: hard to start cold, hot or both? Is the radio original or aftermarket?

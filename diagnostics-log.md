@@ -40,4 +40,16 @@ Do not buy parts yet. The cold-start temperature comparison decides between the 
 ## 2026-12-28: laptop session
 - Bluetooth transfer from the tablet to the laptop works; 10 manuals received.
 - Owner saw 00470 again in the tablet. It was already in the first report. Cause not found yet; details in `research/2026-12-28_laptop-session.md`.
-- No new scan report, freeze frame or live data yet. Brake pedal check still not reported. Nothing was cleared or changed on the car.
+- No new scan report, freeze frame or live data yet. Brake pedal check still not reported. Claude cleared and changed nothing on the car; see the next entry about codes that disappeared.
+
+## 2026-12-28: second scan (14:54) and live data (14:09)
+**Source:** `reports/2026-12-28_1409_live-data-idle-1.pdf`, `reports/2026-12-28_1410_live-data-idle-2.pdf`, `reports/2026-12-28_1454_health-report.pdf`.
+
+- **Only 00470 remains.** P0116, P1429, U111300, 01304, 01305, 01706 and 00944 are no longer listed.
+- Probably cleared between 13:04 and 14:54, **not confirmed by the owner**. If cleared, the earlier freeze frames are probably lost, and the engine codes may need driving or a cold start to return.
+- 00470 still being listed suggests a fault that is present now.
+- **Coolant 99 °C at idle** is believable for a hot engine, so a thermostat stuck open is less likely. It does not clear the sensor: the cold reading is what matters for starting.
+- Intake air 64.5 °C is high but possible at idle in a hot engine bay. Charging voltage 13.43 V is slightly low; watch it.
+- An OK result does not prove the brake vacuum pump works. Brake pedal check still not reported.
+
+**Next:** do not clear codes. Before the first start tomorrow, ignition on, engine off: Report of the same live data page, plus outside temperature. Then time the start and run a new Health Report.
