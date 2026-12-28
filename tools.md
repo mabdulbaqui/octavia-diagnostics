@@ -30,9 +30,19 @@ Car's old socket -> brand adapter -> OBD I main adapter (tighten the screws) -> 
 ## Manual
 - Exact model: [X-431 PRO GT User Manual](https://www.manualslib.com/manual/1822845/Launch-X-431-Pro-Gt.html), V1.00.000, revised 2019-08-15. Open it in a normal browser; the site blocks automated reading, but the full manual was copied from the tablet and is saved as `manuals/product_manual_en.pdf`.
 - Sibling: [X-431 PRO Series User Manual](https://www.manualslib.com/manual/1990402/Launch-X-431-Pro-Series.html). Menus may differ.
-- The printed quick start guide in the case has not been photographed yet.
+- Quick start guide: saved as `manuals/quickstart_en.pdf`. No photo of the printed copy is needed.
 
 What is known from the PRO GT manual:
 - Health Report (Quick Test), System Scan and System Selection are listed in the contents.
 - The **Report** button saves the current data as text; saved reports are under User Info -> My Report.
 - Charging is through the DC-IN port with the supplied cable ([p.15](https://www.manualslib.com/manual/1822845/Launch-X-431-Pro-Gt.html?page=15)).
+
+## Collecting data (from the product manual, page numbers as printed)
+- **Screenshot:** the picture icon in the bottom bar captures any screen. Files go to the Screenshots folder (section 3.4).
+- **Freeze frame:** module > Read Fault Code > Freeze Frame. Emission-related faults only (p.30).
+- **Identification:** module > Version Information (p.29).
+- **Report** button: saves the current screen's data as text, under User Info > My Report (p.30, 36).
+- **Live data:** Read Data Stream > tick items > OK > **Record** (p.31-36). Combine shows up to 4 items on one graph.
+- **Recordings** are `.x431` files under My Report > Recorded Data. The manual only describes playing them back on the tablet, so take screenshots of the playback (Graph, Combine or Value) to share them (p.59-60).
+- Set the tablet clock correctly first: recordings are named by start time (p.36).
+- The dongle needs 9-18 V (quick start guide), so it may drop out during cranking.

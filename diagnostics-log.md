@@ -41,3 +41,7 @@ Do not buy parts yet. The cold-start temperature comparison decides between the 
 - Bluetooth transfer from the tablet to the laptop works; 10 manuals received.
 - Owner saw 00470 again in the tablet. It was already in the first report. Cause not found yet; details in `research/2026-12-28_laptop-session.md`.
 - No new scan report, freeze frame or live data yet. Brake pedal check still not reported. Nothing was cleared or changed on the car.
+
+## 2026-12-28: manuals read (cloud session)
+- Read the product manual's sections on faults, live data and reports, plus the FAQ and quick start guide. Steps added to `tools.md`.
+- They are tool instructions only: no Octavia repair data, and no new evidence about the hard starting.
