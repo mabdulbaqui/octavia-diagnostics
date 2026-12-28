@@ -14,6 +14,8 @@ Status words: **Confirmed** = read from the car or given by the owner. **Likely*
 | ECU part number / software | - | Unknown |
 
 ## Modules
+The Result column is the 13:04 scan. At 14:54 every module was OK except 19 Gateway (00470).
+
 Source: `reports/2026-12-28_health-report.pdf` (Launch, 13:04:43, vehicle software V28.45, app V6.00.016). It contains no part numbers, software versions, coding or freeze frames, so those columns need a separate reading.
 
 | Addr | Module | Result | Part no. | Software | Coding |
@@ -31,17 +33,31 @@ Source: `reports/2026-12-28_health-report.pdf` (Launch, 13:04:43, vehicle softwa
 | 44 | Power steering | OK | ? | ? | ? |
 | 52 | Passenger door | 1 fault | ? | ? | ? |
 
+## Live data, engine idling, 2026-12-28 14:09
+| Reading | Value |
+|---|---|
+| Engine speed (G28) | 736 rpm |
+| Battery voltage (terminal 30) | 13.43 V |
+| Coolant temperature (G62) | 99 °C |
+| Intake air temperature (G42) | 64.5 °C |
+| Engine load | 20.8 %, then 19.6 % |
+| Altitude correction | -3.12 % |
+
+Two captures about 33 s apart. The PDFs are correct; only the extracted `.txt` files have values shifted from "Vehicle Speed" onwards. Use the PDF or the table above.
+
 ## Fault history
 | Date | Module | Code | Meaning | State |
 |---|---|---|---|---|
-| 2026-12-28 | 01 | P0116 | Coolant temp sensor 1, range/performance, implausible signal | Open, not marked sporadic |
-| 2026-12-28 | 01 | P1429 | Brake vacuum pump activation, open circuit or short to ground | Open, not marked sporadic, **safety** |
-| 2026-12-28 | 08 | U111300 | Function limited because of a fault received from another module | Open, passive/sporadic |
-| 2026-12-28 | 19 | 00470 | Comfort databus, single-wire / open circuit | Open |
-| 2026-12-28 | 19 | 01305 | Infotainment databus, no signal | Open |
-| 2026-12-28 | 19 | 01304 | Radio, no signal | Open |
-| 2026-12-28 | 42 | 01706 | Mirror adjustment switch, implausible | Open |
-| 2026-12-28 | 52 | 00944 | Heated outside mirror, front passenger side, electrical fault | Open |
+| 2026-12-28 | 01 | P0116 | Coolant temp sensor 1, range/performance, implausible signal | Seen 13:04, not marked sporadic; absent 14:54 |
+| 2026-12-28 | 01 | P1429 | Brake vacuum pump activation, open circuit or short to ground | Seen 13:04, not marked sporadic, **safety**; absent 14:54 |
+| 2026-12-28 | 08 | U111300 | Function limited because of a fault received from another module | Seen 13:04, passive/sporadic; absent 14:54 |
+| 2026-12-28 | 19 | 00470 | Comfort databus, single-wire / open circuit | **Still present** at 14:54 |
+| 2026-12-28 | 19 | 01305 | Infotainment databus, no signal | Seen 13:04; absent 14:54 |
+| 2026-12-28 | 19 | 01304 | Radio, no signal | Seen 13:04; absent 14:54 |
+| 2026-12-28 | 42 | 01706 | Mirror adjustment switch, implausible | Seen 13:04; absent 14:54 |
+| 2026-12-28 | 52 | 00944 | Heated outside mirror, front passenger side, electrical fault | Seen 13:04; absent 14:54 |
+
+"Absent" does not mean repaired. The codes may have been cleared between the two scans; the owner has not confirmed this.
 
 ## Repairs
 | Date | Work | Effect on hard starting |

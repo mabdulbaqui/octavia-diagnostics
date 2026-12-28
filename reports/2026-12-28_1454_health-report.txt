@@ -1,0 +1,46 @@
+                                                                                 Pre-Repair
+
+        Vehicle Diagnostic Report
+
+The Report is created by
+
+                               Repair Shop
+
+Shop Name:mohamed
+Address:hh
+Zip Code:
+Telephone:
+Email:
+SN:988290001187
+Test Time:2026-12-28 14:54:00
+
+                                              Vehicle Information
+
+Year:2010
+Make:Skoda
+VIN:TMBDA11ZXA2097134
+Odometer:219760 km
+Vehicle Software Version:V28.45
+Diagnostic Application Version:V6.00.016
+Diagnostic path:Health Report
+
+                                                Inspection Result  Open Circuit
+
+19 Data Bus OBD Interface 1 problem exist
+
+1.00470 Combination Comfort Databus In Single Wire
+
+The following systems are OK:
+
+1.01 Engine Electronics
+2.02 Transmission Electronics
+3.03 Brake Electronics
+4.08 Climate Control Module
+5.15 Airbag
+6.16 Steering Column Electronics Systems
+7.17 Instrument Cluster
+8.25 Anti-Theft Immobilizer
+9.42 Driver's Door Electronics
+10.44 Power Steering
+11.52 Passenger's Door Electronics
+

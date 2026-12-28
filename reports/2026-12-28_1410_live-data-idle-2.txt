@@ -1,0 +1,42 @@
+                              DataStream Report                         Pre-Repair
+
+                  The Report is created by                           Unit
+
+                                       Repair Shop                    rpm
+                                                                        V
+Shop Name:mohamed
+Address:hh                                                         degree C
+Zip Code:                                                          degree C
+Telephone:
+Email:                                                                rpm
+SN:988290001187                                                        %
+Test Time:2026-12-28 14:09:57
+                                                                     km/h
+                                              Vehicle Information     rpm
+
+Year:2010                                                              %
+Make:Skoda                                                         degree C
+VIN:TMBDA11ZXA2097134
+Odometer:219760 km                                                     %
+Vehicle Software Version:V28.45
+Diagnostic Application Version:V6.00.016
+Diagnostic path:Health Report>01 Engine Electronics
+
+Read DataStream:
+
+Name                                                Value
+
+004-1, Engine Speed (G28)                            736
+004-2, Battery Voltage- (Terminal 30)               13.43
+004-3, Coolant-Temperature (G62)                    99.00
+004-4, Intake Air-Temperature (G42)                 64.50
+005-1, Engine Speed (G28)                            736
+005-2, Engine Load                                  19.61
+005-3, Vehicle Speed
+005-4, Load Status                                     0
+006-1, Engine Speed (G28)                           Idling
+006-2, Engine Load                                   736
+006-3, Intake Air-Temperature (G42)                 19.22
+006-4, Altitude-Correction Factor                   64.50
+                                                    -3.12
+
