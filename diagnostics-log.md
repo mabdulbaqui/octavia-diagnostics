@@ -62,3 +62,7 @@ Do not buy parts yet. The cold-start temperature comparison decides between the 
 - Compared all three new PDFs with the 13:04 report: the same 12 modules answered at 13:04 and 14:54, and only 00470 is left.
 - 01304 and 01305 did not come back. That fits old, stored codes better than a radio that is permanently silent (inference, a later scan will confirm).
 - The tablet lists 13 reports; 4 are in the repo. The other 9 have not been seen: they may be older history or Version Information.
+
+## 2026-12-28: cable research (cloud session)
+- Researched every cable in the Launch case from the owner's photos. The Octavia needs only the VCI dongle, optionally with the OBD II extension cable. Details: `research/2026-12-28_cables.md`.
+- No effect on the hard-starting diagnosis.

@@ -8,21 +8,23 @@ The Octavia has a standard 16-pin socket. It needs only the **VCI dongle**, plus
 > **Voltage warning:** the cigarette-lighter cable and the battery-clamp cable carry the car's 12 V. The tablet charges from 5 V. **Never plug either one into the tablet**, even if the plug fits.
 
 ## Cables
+Detailed research, sources and safety notes: `research/2026-12-28_cables.md`. Where they differ, that file is newer.
+
 | What it looks like | What it is | Confidence | Use on the Octavia? |
 |---|---|---|---|
 | Label `SG-14` | SsangYong 14-pin adapter | Read | No |
 | Label `NN 14+16` | Nissan 14-pin + 16-pin adapter | Read | No |
 | Label `DU-4` | Daihatsu 4-pin adapter (kit lists include a "Daihatsu-4"; none mention "DU-4") | Likely | No |
 | Label `UNIVERSAL-...`, with thin loose leads | Universal jumper adapter, for connecting single pins by hand | Partly read | **No.** A wrong pin can cause damage |
-| Short cable, one black and one white flat plug | Older VW/Audi 2+2-pin adapter | Likely | No. For VW-group cars without a 16-pin socket |
+| Short cable, one black and one white flat plug | Older VW/Audi 2x2-pin adapter (black = power, white = data) | Confirmed by shape | No. For VW-group cars without a 16-pin socket |
 | Large round plug with threaded ring | BMW 20-pin or Mercedes 38-pin adapter | Likely, brand unclear | No |
-| Yellow 4 mm banana plug | Part of one of the adapters in that bag | Unknown | No |
+| Yellow 4 mm banana plug | Most likely the third lead of the UNIVERSAL adapter | Likely | No |
 | Red/blue/black wires to a small white plug | Brand adapter | Unknown | No |
 | Thick cable: screw-in D-plug, 16-pin plug, round power socket | OBD I main adapter: joins a brand adapter to the dongle | Likely | No |
 | Cigarette-lighter plug to round plug | 12 V power for the OBD I main adapter | Likely | No |
 | Red and black cable with clamps and in-line fuse | 12 V battery power for the OBD I main adapter | Likely | No |
 | Small glass tubes | Spare fuses for the power cables | Likely | - |
-| USB cable with grey/white wide connector | Possibly a USB-to-serial (RS-232) adapter; may not be a Launch part | Unknown | Needs a photo of the wide end |
+| USB cable with grey/white wide connector | Possibly a USB-to-serial or USB-to-disk adapter; not in the Launch package list | Unknown | Needs a photo of the wide end |
 
 ## How the brand adapters are used (other cars only)
 Car's old socket -> brand adapter -> OBD I main adapter (tighten the screws) -> VCI dongle. If that socket has no power, feed the main adapter from the lighter **or** battery cable. Source: sibling PRO Series manual, seen through search excerpts.
