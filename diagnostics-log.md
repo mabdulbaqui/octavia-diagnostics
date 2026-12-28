@@ -36,3 +36,8 @@ Do not buy parts yet. The cold-start temperature comparison decides between the 
 - Is the radio original or aftermarket?
 - Is it hard to start cold, hot, or both?
 - Engine code and ECU part number.
+
+## 2026-12-28: laptop session
+- Bluetooth transfer from the tablet to the laptop works; 10 manuals received.
+- Owner saw 00470 again in the tablet. It was already in the first report. Cause not found yet; details in `research/2026-12-28_laptop-session.md`.
+- No new scan report, freeze frame or live data yet. Brake pedal check still not reported. Nothing was cleared or changed on the car.
