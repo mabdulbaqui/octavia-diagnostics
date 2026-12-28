@@ -14,6 +14,8 @@ Read this, then `car-profile.md` and `diagnostics-log.md`, and continue the hard
 4. Cold-start recording of module 01: coolant temp, intake air temp, RPM, battery voltage, plus outside temperature.
 5. Answers: hard to start cold, hot or both? Is the radio original or aftermarket?
 
+6. Photos: printed quick start guide (both sides), and the wide end of the grey/white USB connector. See `tools.md`.
+
 ## How reports arrive
 - **Link:** `https://usglfile.dbscar.com/...pdf`, downloaded with curl into `reports/`. The cloud environment already allows this site.
 - **Gmail:** the connector is linked to the owner's Claude account. Search only for car report emails (subject `Octavia report`, or containing `dbscar.com`). Read only: do not send, label or delete mail.
