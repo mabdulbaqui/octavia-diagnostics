@@ -24,6 +24,9 @@ The owner says these notes are a small early draft: incomplete, and some of it i
 6. Module 19: is 00470 sporadic? Read Data Stream entries for comfort / door / single wire.
 7. Intelligent Diagnosis > Maintenance record, and Diagnostic History.
 8. Corrections to the draft notes.
+9. Dash fuse 31 (vacuum pump, 20 A): check it against the fuse card. Details in `research/2026-12-28_car-research.md`.
+10. Data sticker photo (engine and gearbox codes), and the Takata airbag check on Škoda's site.
+11. Photos: printed quick start guide (both sides), and the wide end of the grey/white USB connector. See `tools.md`.
 
 ## How reports arrive
 - **Link:** `https://usglfile.dbscar.com/...pdf`, downloaded with curl into `reports/`. The cloud environment already allows this site.

@@ -7,6 +7,7 @@ Diagnosis and full record of a 2010 Škoda Octavia (1Z). Keep this repository **
 | `HANDOFF.md` | Current state and next steps. **Start here.** |
 | `car-profile.md` | Modules, identification, fault history, repairs |
 | `diagnostics-log.md` | Dated log of scans, findings and tests |
+| `tools.md` | Launch tablet cables and manual links |
 | `reports/` | Original scan reports and their extracted text |
 | `manuals/` | Launch X-431 PRO GT manuals copied from the tablet |
 | `research/` | Notes on tools and ways to connect |
