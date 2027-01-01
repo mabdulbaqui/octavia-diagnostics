@@ -17,6 +17,7 @@ The owner says these notes are a small early draft: incomplete, and some of it i
 - Laptop session findings, including how to transfer files by Bluetooth and notes on 00470: `research/2026-12-28_laptop-session.md`.
 
 - Launch manual read; exact taps for the next readings are in `tools.md`, "Collecting data".
+- Arabic report for the technician: `reports/2026-12-28_technician-report-ar.pdf`.
 
 ## Waiting for the owner
 1. Brake pedal check result (steps in `diagnostics-log.md`).

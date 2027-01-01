@@ -66,3 +66,8 @@ Do not buy parts yet. The cold-start temperature comparison decides between the 
 ## 2026-12-28: cable research (cloud session)
 - Researched every cable in the Launch case from the owner's photos. The Octavia needs only the VCI dongle, optionally with the OBD II extension cable. Details: `research/2026-12-28_cables.md`.
 - No effect on the hard-starting diagnosis.
+
+## 2026-12-28 data: technician report in Arabic (cloud session, written later)
+- Made `reports/2026-12-28_technician-report-ar.html` and `.pdf`: all 8 codes, what to check, hard-start test steps and blank fields for workshop readings.
+- Online copy (private to the owner): https://claude.ai/artifact/PeDz3G8v6GsNLwwkDD71Te
+- No new scan data. Nothing was changed on the car.

@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>تقرير أعطال الأوكتافيا للفني</title>
+<meta name="claude:search" content="تقرير أعطال سيارة باللغة العربية موجّه لفني الورشة: أكواد الأعطال من كشف سكودا أوكتافيا 2010، معنى كل كود، ما يجب فحصه، وخانات لتسجيل قراءات الاختبار. An Arabic right-to-left car fault code report for a mechanic.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&family=IBM+Plex+Sans+Arabic:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* layout: a single workshop sheet — complaint, fault list, checks, test steps, blank reading form */
+:root{
+  --paper:#f3f5f6; --sheet:#ffffff; --ink:#17222b; --muted:#566673; --line:#d5dde2;
+  --accent:#0f5f6b; --danger:#b3261e; --danger-bg:#fcecea; --warn:#8a5300; --warn-bg:#fff3dc; --calm-bg:#eaf0f3;
+  --body:"IBM Plex Sans Arabic","Noto Sans Arabic",Tahoma,sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,Consolas,monospace;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --paper:#10171c; --sheet:#182228; --ink:#e8eef1; --muted:#9fb0bb; --line:#2f3e47;
+    --accent:#6cc5d1; --danger:#ff9a92; --danger-bg:#3a1f1e; --warn:#f2bd62; --warn-bg:#3a2c14; --calm-bg:#21303a;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --paper:#10171c; --sheet:#182228; --ink:#e8eef1; --muted:#9fb0bb; --line:#2f3e47;
+  --accent:#6cc5d1; --danger:#ff9a92; --danger-bg:#3a1f1e; --warn:#f2bd62; --warn-bg:#3a2c14; --calm-bg:#21303a;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.75}
+main{max-width:820px;margin:0 auto;padding:24px 16px 48px;display:flex;flex-direction:column;gap:28px}
+section{display:flex;flex-direction:column;gap:12px}
+h1{font-size:1.75rem;line-height:1.35;margin:0;text-wrap:balance}
+h2{font-size:1.2rem;margin:0;padding-bottom:6px;border-bottom:2px solid var(--accent);text-wrap:balance}
+h3{font-size:1.05rem;margin:0;line-height:1.5}
+p{margin:0}
+ul,ol{margin:0;padding-inline-start:1.4em}
+li{margin-block:2px}
+.c{font-family:var(--mono);font-weight:600;direction:ltr;unicode-bidi:isolate;white-space:nowrap}
+.en{display:block;direction:ltr;unicode-bidi:isolate;text-align:right;color:var(--muted);font-size:.8rem;line-height:1.5}
+.muted{color:var(--muted);font-size:.9rem}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin:0}
+.facts div{background:var(--sheet);padding:8px 12px}
+.facts dt{color:var(--muted);font-size:.8rem}
+.facts dd{margin:0;font-weight:500}
+.box{background:var(--sheet);border:1px solid var(--line);border-radius:6px;padding:14px 16px;display:flex;flex-direction:column;gap:8px}
+.box.danger{background:var(--danger-bg);border-color:var(--danger)}
+.box.warn{background:var(--warn-bg);border-color:var(--warn)}
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;background:var(--sheet);font-size:.93rem}
+th,td{border:1px solid var(--line);padding:7px 10px;text-align:start;vertical-align:top}
+th{background:var(--calm-bg);font-weight:700}
+tr.danger td:first-child{border-inline-start:6px solid var(--danger)}
+tr.warn td:first-child{border-inline-start:6px solid var(--warn)}
+.tag{display:inline-block;border-radius:4px;padding:0 8px;font-size:.8rem;font-weight:700;background:var(--calm-bg)}
+.tag.danger{background:var(--danger-bg);color:var(--danger)}
+.tag.warn{background:var(--warn-bg);color:var(--warn)}
+.fault{background:var(--sheet);border:1px solid var(--line);border-inline-start:6px solid var(--accent);border-radius:6px;padding:14px 16px;display:flex;flex-direction:column;gap:8px}
+.fault.danger{border-inline-start-color:var(--danger)}
+.fault.warn{border-inline-start-color:var(--warn)}
+.form td{height:2.4em}
+.write{border-bottom:1px solid var(--line);height:2.2em}
+@media print{
+  :root,:root:not([data-theme="light"]),:root[data-theme="dark"]{--paper:#fff;--sheet:#fff;--ink:#000;--muted:#444;--line:#aab;--accent:#0f5f6b;--danger:#b3261e;--danger-bg:#fcecea;--warn:#8a5300;--warn-bg:#fff3dc;--calm-bg:#eaf0f3;color-scheme:light}
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  body{font-size:10.5pt;line-height:1.6}
+  main{max-width:none;padding:0;gap:18px}
+  h2,h3{break-after:avoid}
+  .box,.fault,tr,dl{break-inside:avoid}
+}
+</style>
+</head>
+<body>
+<main>
+
+<header style="display:flex;flex-direction:column;gap:12px">
+  <h1>تقرير أعطال للفني: سكودا أوكتافيا 2010</h1>
+  <dl class="facts">
+    <div><dt>الموديل</dt><dd>أوكتافيا A5 فيس ليفت (<span class="c">1Z</span>) «فانتازيا»</dd></div>
+    <div><dt>رقم الشاسيه (VIN)</dt><dd><span class="c">TMBDA11ZXA2097134</span></dd></div>
+    <div><dt>العداد</dt><dd>219,760 كم</dd></div>
+    <div><dt>تاريخ الكشف</dt><dd>28 ديسمبر 2026 (الساعة <span class="c">13:04</span> و <span class="c">14:54</span>)</dd></div>
+    <div><dt>جهاز الكشف</dt><dd><span class="c">Launch X-431 PRO GT</span></dd></div>
+    <div><dt>كود المحرك / الفتيس</dt><dd>لم يُقرأ بعد</dd></div>
+  </dl>
+</header>
+
+<section>
+  <h2>الشكوى الأساسية</h2>
+  <div class="box warn">
+    <h3>صعوبة في تشغيل المحرك: يلف المارش طويلاً وتحتاج السيارة أكثر من محاولة.</h3>
+    <p>تم تغيير <strong>البطارية</strong> و<strong>طلمبة البنزين</strong> من قبل، والمشكلة ما زالت موجودة.</p>
+  </div>
+  <div class="box danger">
+    <h3>تنبيه أمان قبل قيادة السيارة: الفرامل</h3>
+    <p>ظهر كود <span class="c">P1429</span> الخاص بطلمبة فاكيوم الفرامل. اختبر الدواسة والسيارة واقفة: المحرك مطفأ، اضغط الدواسة 5 مرات وثبّت قدمك عليها، ثم شغّل. المفروض أن تنزل الدواسة قليلاً. <strong>لو ظلت ناشفة لا تقد السيارة.</strong> نجاح هذا الاختبار لا يثبت أن الطلمبة الكهربائية سليمة.</p>
+  </div>
+  <div class="box">
+    <p><strong>لا تمسح الأكواد</strong> قبل حفظ بيانات <span class="c">Freeze Frame</span>. <strong>ولا تغيّر أي قطعة</strong> قبل اختبار التشغيل على البارد.</p>
+  </div>
+</section>
+
+<section>
+  <h2>قائمة الأعطال (8 أكواد)</h2>
+  <p class="muted">كلها ظهرت في كشف <span class="c">13:04</span>. في كشف <span class="c">14:54</span> لم يبق إلا <span class="c">00470</span>. الأرجح أن الباقي مُسح (غير مؤكد)، واختفاؤه لا يعني أنه اتصلّح.</p>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>الكود</th><th>المعنى والوحدة</th><th>كشف <span class="c">14:54</span></th></tr></thead>
+    <tbody>
+      <tr class="danger"><td><span class="c">P1429</span><br><span class="tag danger">أمان</span></td>
+        <td>طلمبة فاكيوم الفرامل: قطع أو قصر مع الأرضي<br><span class="muted">01 كمبيوتر المحرك</span><span class="en">Brake Vacuum Pump Activation: Open Circuit / Short To Ground</span></td>
+        <td>لم يظهر</td></tr>
+      <tr class="warn"><td><span class="c">P0116</span><br><span class="tag warn">تشغيل</span></td>
+        <td>حساس حرارة مياه التبريد: قراءة غير منطقية<br><span class="muted">01 كمبيوتر المحرك</span><span class="en">Engine Coolant Temperature Sensor 1: Range/Performance, Implausible Signal</span></td>
+        <td>لم يظهر</td></tr>
+      <tr class="warn"><td><span class="c">00470</span><br><span class="tag warn">موجود</span></td>
+        <td>شبكة الراحة (Comfort CAN) تعمل على سلك واحد<br><span class="muted">19 وحدة البوابة (Gateway)</span><span class="en">Comfort Databus In Single Wire: Open Circuit</span></td>
+        <td><strong>ما زال موجوداً</strong></td></tr>
+      <tr><td><span class="c">00944</span></td>
+        <td>سخان مراية الراكب الأمامي: عطل كهربائي<br><span class="muted">52 باب الراكب</span><span class="en">Heated Outside Mirror, Front Passenger Side: Electrical Fault In Circuit</span></td>
+        <td>لم يظهر</td></tr>
+      <tr><td><span class="c">01706</span></td>
+        <td>مفتاح ضبط المرايا: إشارة غير منطقية<br><span class="muted">42 باب السائق</span><span class="en">Mirror Adjustment Switch: Implausible Signal</span></td>
+        <td>لم يظهر</td></tr>
+      <tr><td><span class="c">01304</span></td>
+        <td>الراديو لا يرد على الشبكة<br><span class="muted">19 وحدة البوابة</span><span class="en">Radio: No Signal/Communication</span></td>
+        <td>لم يظهر</td></tr>
+      <tr><td><span class="c">01305</span></td>
+        <td>شبكة الترفيه (الراديو) بدون إشارة<br><span class="muted">19 وحدة البوابة</span><span class="en">Databus Infotainment: No Signal/Communication</span></td>
+        <td>لم يظهر</td></tr>
+      <tr><td><span class="c">U111300</span></td>
+        <td>وظيفة محدودة بسبب قيمة خاطئة من وحدة أخرى (متقطع)<br><span class="muted">08 كنترول التكييف</span><span class="en">Function Limitation Due To Received Malfunction Value: Passive/Sporadic</span></td>
+        <td>لم يظهر</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="muted">وحدات ظهرت سليمة في الكشفين: 02 الفتيس، 03 الفرامل <span class="c">ABS</span>، 15 الإيرباج، 16 عمود الدريكسيون، 17 التابلوه، 25 الإيموبيليزر، 44 الباور.</p>
+</section>
+
+<section>
+  <h2>ماذا تفحص لكل عطل</h2>
+  <p class="muted">الأسباب التالية احتمالات للفحص وليست تشخيصاً مؤكداً.</p>
+
+  <div class="fault danger">
+    <h3><span class="c">P1429</span> طلمبة فاكيوم الفرامل</h3>
+    <ul>
+      <li>الفيوز أولاً. حسب مصدر عام هو رقم 31 (<span class="c">20A</span>) في علبة التابلوه، فطابقه مع كارت فيوزات السيارة. لا تركّب فيوز أكبر، ولو ضرب الجديد توقف وافحص القصر.</li>
+      <li>الضفيرة وفيشة الطلمبة.</li>
+      <li>وحدة/ريليه التحكم <span class="c">J542</span> ثم الطلمبة نفسها <span class="c">V192</span>.</li>
+      <li>خراطيم الفاكيوم: أي تهريب قد يؤثر على التشغيل أيضاً (احتمال).</li>
+    </ul>
+  </div>
+
+  <div class="fault warn">
+    <h3><span class="c">P0116</span> حساس حرارة المياه <span class="c">G62</span></h3>
+    <p>المشتبه الأول في صعوبة التشغيل، <strong>لكنه غير مثبت</strong>. كمبيوتر المحرك يحدد كمية البنزين وقت التشغيل حسب حرارة المياه. لو المحرك بارد والقراءة عالية سيعطي بنزيناً أقل من المطلوب.</p>
+    <ul>
+      <li>فيشة الحساس وسلكه (صدأ، رطوبة، قطع).</li>
+      <li>مستوى مياه التبريد ووجود هواء في الدورة (والمحرك بارد).</li>
+      <li>الثرموستات: هل ترتفع الحرارة بثبات وتستقر؟</li>
+      <li>قراءة 99°م والمحرك ساخن منطقية، لكنها لا تبرئ الحساس. المهم قراءة البارد.</li>
+    </ul>
+  </div>
+
+  <div class="fault warn">
+    <h3><span class="c">00470</span> شبكة الراحة على سلك واحد</h3>
+    <p>أحد سلكي الشبكة فيه قطع أو قصر، أو توجد وحدة معطلة عليها. لا يوجد ما يربطه بصعوبة التشغيل.</p>
+    <ul>
+      <li>ضفيرة البابين الأماميين بين الباب والهيكل (أول اشتباه لأن وحدتي البابين ظهرت عليهما أعطال).</li>
+      <li>رطوبة تحت السجاد وداخل الأبواب.</li>
+      <li>قراءات <span class="c">Data Stream</span> في الوحدة 19 الخاصة بالأبواب وشبكة الراحة.</li>
+    </ul>
+  </div>
+
+  <div class="fault">
+    <h3>باقي الأكواد</h3>
+    <ul>
+      <li><span class="c">00944</span>: سلك سخان المراية داخل باب الراكب، والمراية نفسها.</li>
+      <li><span class="c">01706</span>: مفتاح ضبط المرايا في باب السائق وفيشته.</li>
+      <li><span class="c">01304</span> و <span class="c">01305</span>: هل الراديو أصلي؟ افحص فيوزه وفيشته. الأرجح أنها أكواد قديمة مخزنة لأنها لم ترجع.</li>
+      <li><span class="c">U111300</span>: عطل تابع لعطل في وحدة أخرى. قد يكون سببه <span class="c">P1429</span> (غير مثبت).</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <h2>خطوات اختبار صعوبة التشغيل</h2>
+  <ol>
+    <li>اعمل كشفاً جديداً واحفظ <span class="c">Freeze Frame</span> لأي كود رجع.</li>
+    <li>بعد مبيت السيارة، كونتاكت <span class="c">ON</span> والمحرك مطفأ: قارن حرارة الجو وحرارة المياه <span class="c">G62</span> وهواء السحب <span class="c">G42</span>. المفروض الفرق في حدود 5°م. لو قراءة المياه بعيدة: الحساس أو سلكه أو فيشته.</li>
+    <li>سجّل أثناء المارش اللفات <span class="c">RPM</span> والجهد. لو <span class="c">RPM = 0</span> افحص حساس الكرنك <span class="c">G28</span>. لو الجهد أقل من <span class="c">9.6V</span> تقريباً: البطارية أو الكابلات أو المارش.</li>
+    <li>في يوم آخر على البارد: كونتاكت <span class="c">ON</span> لمدة 3 ثوانٍ، ثم <span class="c">OFF</span>، ثم <span class="c">ON</span> 3 ثوانٍ، ثم شغّل. لو دارت أسرع بوضوح فضغط البنزين يتسرب طوال الليل.</li>
+    <li>قِس ضغط البنزين أثناء التشغيل وبعد 10 دقائق من الإطفاء، وقارنه بقيمة المصنع لكود المحرك. لو الضغط يهبط: رشاش مهرّب، أو بلف عدم الرجوع، أو منظم الضغط. تغيير الطلمبة لا يستبعد المنظم لو كان منفصلاً عنها.</li>
+    <li>أثناء التسخين يجب أن ترتفع حرارة المياه بثبات إلى حوالي 85–100°م وتستقر.</li>
+  </ol>
+</section>
+
+<section>
+  <h2>قراءات سابقة (المحرك ساخن على السلانسيه)</h2>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>القراءة (28/12 الساعة <span class="c">14:09</span>)</th><th>القيمة</th></tr></thead>
+    <tbody>
+      <tr><td>لفات المحرك <span class="c">G28</span></td><td><span class="c">736 rpm</span></td></tr>
+      <tr><td>جهد الكهرباء (طرف 30)</td><td><span class="c">13.43 V</span> (منخفض قليلاً، يُتابع)</td></tr>
+      <tr><td>حرارة المياه <span class="c">G62</span></td><td><span class="c">99 °C</span></td></tr>
+      <tr><td>هواء السحب <span class="c">G42</span></td><td><span class="c">64.5 °C</span> (عالية لكنها ممكنة)</td></tr>
+      <tr><td>حمل المحرك</td><td><span class="c">19.6 – 20.8 %</span></td></tr>
+    </tbody>
+  </table>
+  </div>
+</section>
+
+<section>
+  <h2>قراءات الورشة (تُملأ أثناء الفحص)</h2>
+  <div class="scroll">
+  <table class="form">
+    <thead><tr><th>القراءة</th><th>بارد قبل التشغيل</th><th>أثناء المارش</th><th>بعد التسخين</th></tr></thead>
+    <tbody>
+      <tr><td>حرارة الجو</td><td></td><td></td><td></td></tr>
+      <tr><td>حرارة المياه <span class="c">G62</span></td><td></td><td></td><td></td></tr>
+      <tr><td>هواء السحب <span class="c">G42</span></td><td></td><td></td><td></td></tr>
+      <tr><td><span class="c">RPM</span></td><td></td><td></td><td></td></tr>
+      <tr><td>جهد البطارية</td><td></td><td></td><td></td></tr>
+      <tr><td>ضغط البنزين</td><td></td><td></td><td></td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p><strong>نتيجة الفحص والقطع المطلوبة:</strong></p>
+  <div class="write"></div>
+  <div class="write"></div>
+  <div class="write"></div>
+</section>
+
+<section>
+  <h2>معلومات ناقصة</h2>
+  <ul>
+    <li>كود المحرك وكود الفتيس ورقم كمبيوتر المحرك (من <span class="c">Version Information</span> أو ملصق البيانات).</li>
+    <li>هل صعوبة التشغيل على البارد أم الساخن أم الاثنين؟</li>
+    <li>بيانات <span class="c">Freeze Frame</span> لكل الأكواد.</li>
+  </ul>
+</section>
+
+</main>
+</body>
+</html>
