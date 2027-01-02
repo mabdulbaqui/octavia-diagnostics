@@ -71,3 +71,6 @@ Do not buy parts yet. The cold-start temperature comparison decides between the 
 - Made `reports/2026-12-28_technician-report-ar.html` and `.pdf`: all 8 codes, what to check, hard-start test steps and blank fields for workshop readings.
 - Online copy (private to the owner): https://claude.ai/artifact/PeDz3G8v6GsNLwwkDD71Te
 - No new scan data. Nothing was changed on the car.
+
+## 2027-01-02: cable and community research (cloud session)
+- See `research/2027-01-02_cables-egypt.md`. No new car data; nothing changed on the car.
