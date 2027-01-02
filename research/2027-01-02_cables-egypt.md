@@ -18,6 +18,6 @@ No Egyptian listing found for vLinker.
 
 ## Egyptian owners (Nile Motors, old posts, threads could not be opened)
 - VCDS cables: https://www.nilemotors.net/Nile/443584-vcds-vag.html (a generic ELM327 did not work with VCDS)
-- A5 problem mentioning a temperature sensor: https://www.nilemotors.net/Nile/124224-a5.html
+- One discussion mentions a scanner flagging the temperature sensor (which thread is not confirmed). A5 problem thread: https://www.nilemotors.net/Nile/124224-a5.html
 - Long A4/A5/Fantasia maintenance thread: https://www.nilemotors.net/Nile/413379-a4-a5-fantasia-30.html
 - No post found that matches this hard start and names a fix. Facebook groups were not searchable.
